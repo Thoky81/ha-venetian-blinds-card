@@ -2,7 +2,13 @@
 
 A **tilt-focused** custom card for Home Assistant, designed for venetian (horizontal) blinds. Instead of fiddly sliders, users tap **preset buttons** to snap the slats to common angles.
 
-[![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
+[![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
+[![Release](https://img.shields.io/github/v/release/Thoky81/ha-venetian-blinds-card)](https://github.com/Thoky81/ha-venetian-blinds-card/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Thoky81&repository=ha-venetian-blinds-card&category=plugin)
+
+![The three layouts (cards, list, segmented) in a light and a dark theme](images/preview.png)
 
 ## Features
 
@@ -17,18 +23,19 @@ A **tilt-focused** custom card for Home Assistant, designed for venetian (horizo
 - **Visual editor** — full GUI configuration, no YAML required
 - **Tilt-only** — no slider, no open/close noise; just the angles you actually use
 
-## Preview
-
-Open [`previews.html`](previews.html) in a browser to see the three layouts side by side.
-
 ## Installation
 
-### HACS (recommended)
+### Marketplace (Home Assistant 2026.11 and later)
 
-1. In HACS → **Frontend** → ⋯ → **Custom repositories**
-2. Add this repository URL, category **Lovelace**
-3. Install **Venetian Blinds Card**
-4. Refresh your browser
+1. **Settings → Marketplace → Add from link** (needs a GitHub account connected in the Marketplace)
+2. Paste `https://github.com/Thoky81/ha-venetian-blinds-card` and install **Venetian Blinds Card**
+3. Reload the browser page
+
+### HACS (Home Assistant 2026.10 and older)
+
+1. Click **Open in HACS** above, or in HACS → ⋮ → **Custom repositories** add this repository URL with type **Dashboard** (older HACS: **Lovelace**)
+2. Install **Venetian Blinds Card**
+3. Reload the browser page
 
 ### Manual
 

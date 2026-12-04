@@ -7,3 +7,5 @@ Tilt-focused control card for venetian horizontal blinds. Snap-to-preset buttons
 - Configurable presets
 - Responsive (container queries)
 - Full GUI editor
+
+<img src="https://raw.githubusercontent.com/Thoky81/ha-venetian-blinds-card/main/images/preview.png" width="620" alt="Cards, list and segmented layouts in a light and a dark theme">
