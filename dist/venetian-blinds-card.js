@@ -5,7 +5,7 @@
  * License: MIT
  */
 
-const VERSION = "0.3.6";
+const VERSION = "0.3.7";
 
 const COLOR_KEYS = ["accent_color", "active_text_color", "inactive_background", "inactive_text_color", "title_color"];
 const COLOR_VARS = {
