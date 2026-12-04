@@ -5,7 +5,6 @@ A **tilt-focused** custom card for Home Assistant, designed for venetian (horizo
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
 [![Release](https://img.shields.io/github/v/release/Thoky81/ha-venetian-blinds-card)](https://github.com/Thoky81/ha-venetian-blinds-card/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Buy me a beer](https://img.shields.io/badge/Buy%20me%20a%20beer-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/thoky81)
 
 [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Thoky81&repository=ha-venetian-blinds-card&category=plugin)
 
@@ -107,9 +106,6 @@ The card uses **container queries**, not viewport media queries — it responds 
 - **List**: chips wrap below the blind name
 - **Cards**: preset labels disappear, leaving icon-only buttons
 - **Segmented**: labels disappear; at very narrow widths the name and status pill stack
-
-## Support
-If this saves you time or you just like it, you can [buy me a beer 🍺](https://ko-fi.com/thoky81). Thank you!
 
 ## License
 
